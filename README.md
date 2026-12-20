@@ -1,16 +1,22 @@
-## Hi there 👋
+# Mohammad Sadegh Borhani
 
-<!--
-**mohammad-s-borhani/mohammad-s-borhani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Business Intelligence Developer
 
-Here are some ideas to get you started:
+I focus on designing and developing Business Intelligence solutions, with an emphasis on data warehousing, analytical data models, and Microsoft BI technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+
+- **Database:** Microsoft SQL Server, T-SQL
+- **ETL:** SQL Server Integration Services (SSIS)
+- **Analytics:** SQL Server Analysis Services (SSAS Tabular)
+- **Data Visualization:** Power BI
+- **Analytics Language:** DAX
+- **Data Architecture:** Data Warehousing, Dimensional Modeling
+
+### Current Focus
+
+Building practical BI solutions, developing analytical models, and strengthening expertise in enterprise data platforms.
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/in/mohammad-s-borhani/)
